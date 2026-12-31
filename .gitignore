@@ -36,3 +36,99 @@ install.conf.backup
 
 nbproject/*
 gentestsms.php
+
+# Local-only dev notes (security/triage), not for publication
+docs/dev/
+
+# ---------------------------------------------------------------------------
+# PHP / Composer
+# ---------------------------------------------------------------------------
+/vendor/
+composer.phar
+.composer/
+auth.json
+.phpunit.result.cache
+.phpunit.cache/
+/phpunit.xml
+.php-cs-fixer.cache
+.php_cs.cache
+.phpcs.cache
+.phpstan.cache/
+.psalm/
+phpstan.neon
+.phpactor.json
+build/
+dist/
+
+# ---------------------------------------------------------------------------
+# Environment / secrets
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+!.env.dist
+*.local.php
+secrets.php
+*.pem
+*.key
+
+# ---------------------------------------------------------------------------
+# Logs, cache, temp
+# ---------------------------------------------------------------------------
+*.cache
+*.tmp
+*.bak
+*.orig
+# NOTE: playSMS manages its own web/storage (cache, sessions, tpl) with tracked
+# placeholder index.html files, so no generic cache/ or tmp/ dir rule here.
+
+# ---------------------------------------------------------------------------
+# Editors / OS
+# ---------------------------------------------------------------------------
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+Thumbs.db
+Desktop.ini
+.AppleDouble
+.LSOverride
+._*
+
+# ---------------------------------------------------------------------------
+# Node / frontend tooling (if used for assets)
+# ---------------------------------------------------------------------------
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ---------------------------------------------------------------------------
+# AI assistant / agent tooling (local-only, not for the repo)
+# ---------------------------------------------------------------------------
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+.claude.json
+.mcp.json
+GEMINI.md
+.gemini/
+AGENTS.md
+.cursor/
+.cursorrules
+.cursorignore
+.aider*
+.windsurfrules
+.windsurf/
+.continue/
+.codeium/
+.github/copilot-instructions.md
+.roo/
+.roomodes
+.cline/
+.goose/
+.specstory/
+.ai/
+llms.txt
