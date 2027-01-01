@@ -1,0 +1,54 @@
+{{ DIALOG_DISPLAY }}
+<h2>{{ Manage }} {{ gateway_name }}</h2>
+<form action=index.php?app=main&inc=gateway_farazsms&op=manage_save method=post>
+	{{ CSRF_FORM }}
+	<table class=playsms-table>
+		<tbody>
+			<tr>
+				<td class=label-sizer>{{ Gateway }}</td>
+				<td>{{ gateway_name }}</td>
+			</tr>
+			<tr>
+				<td>{{ Faraz SMS API base URL }}</td>
+				<td>
+					<input type=text maxlength=255 name=url value="{{ url }}">
+					{{ HINT_API_URL }}
+				</td>
+			</tr>
+			<tr>
+				<td>{{ API key }}</td>
+				<td>
+					<input type=password maxlength=255 name=api_key value="">
+					{{ HINT_API_KEY }}
+				</td>
+			</tr>
+			<tr>
+				<td>{{ Module sender ID }}</td>
+				<td>
+					<input type=text size=20 maxlength=20 name=module_sender value="{{ module_sender }}">
+					{{ HINT_MODULE_SENDER }}
+				</td>
+			</tr>
+			<tr>
+				<td>{{ Number format }}</td>
+				<td>
+					<input type=text size=16 maxlength=16 name=number_format value="{{ number_format }}">
+					{{ HINT_NUMBER_FORMAT }}
+				</td>
+			</tr>
+			<tr>
+				<td>{{ Module timezone }}</td>
+				<td>
+					<input type=text size=5 maxlength=5 name=datetime_timezone value="{{ datetime_timezone }}">
+					{{ HINT_TIMEZONE }}
+				</td>
+			</tr>
+		</tbody>
+	</table>
+	<p><input type=submit class=button value="{{ Save }}">
+</form>
+<p>
+	{{ Notes }}:<br />
+	- {{ DOCS_NOTE }}<br />
+</p>
+<p>{{ BUTTON_BACK }}

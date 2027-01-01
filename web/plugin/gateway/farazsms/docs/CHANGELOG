@@ -1,0 +1,2 @@
+Version 1.0
+- Initial Faraz SMS gateway plugin supporting POST /ws/v1/sms/simple and POST /ws/v1/sms/pattern with Api-Key auth.

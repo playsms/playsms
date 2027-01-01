@@ -1,0 +1,7 @@
+Plugin  : Faraz SMS gateway for playSMS
+Author  : Faraz SMS (https://farazsms.com)
+Docs    : https://docs.farazsms.com
+License : GPLv3
+
+This gateway plugin sends SMS messages via the official Faraz SMS REST API
+(https://api.farazsms.com) using Api-Key header authentication.
